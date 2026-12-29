@@ -11,10 +11,10 @@ This project offers optimization and modeling tools for investment strategies. L
 
 # Portfolio Optimizer
 ➡️ Optimize your portfolio in this app and compare your current mix with min-volatility, max-Sharpe and risk-parity portfolios against a benchmark.
-
+###### built 2 years later.
 ### Check it out @ [PortfolioOptimizer.app](https://portfolio-op-v2-tu7hjcscvqq7vurwpznu9e.streamlit.app/)
- <br/> 
- 
+
+ #
 ### [View Risk Analysis w/ 15 risk metrics in Python](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/RiskAnalysis.ipynb)
 ### [Fama French 3-Factor Modeling (w/ model validation) of NYSE stocks in Python](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/Multi_Factor_Analysis3.ipynb)
 ### [Meet Min Volatility and Max Sharpe Ratio on the EfficientFrontier of NSE stocks](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/ETFs.ipynb)
