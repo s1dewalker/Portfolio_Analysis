@@ -9,8 +9,11 @@ A portfolio, if selected properly, is less vulnerable to extreme highs and lows,
 This project offers optimization and modeling tools for investment strategies. Leveraging Efficient Frontier modeling, Monte Carlo simulation, risk metrics (Sharpe ratio, VaR), and Fama French factor models w/ python libraries like pandas, yfinance, and PyPortfolioOpt. <br/>
 <br/>
 
-## [Portfolio Optimizer](https://portfolio-op-v2-tu7hjcscvqq7vurwpznu9e.streamlit.app/): Optimize your portfolio and compare your current mix with min-volatility, max-Sharpe and risk-parity portfolios against a benchmark.
+### [Portfolio Optimizer](https://portfolio-op-v2-tu7hjcscvqq7vurwpznu9e.streamlit.app/) 
+➡️ Optimize your portfolio in this app and compare your current mix with min-volatility, max-Sharpe and risk-parity portfolios against a benchmark. <br/>
 
+ <br/> 
+ 
 ### [View Risk Analysis w/ 15 risk metrics in Python](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/RiskAnalysis.ipynb)
 ### [Fama French 3-Factor Modeling (w/ model validation) of NYSE stocks in Python](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/Multi_Factor_Analysis3.ipynb)
 ### [Meet Min Volatility and Max Sharpe Ratio on the EfficientFrontier of NSE stocks](https://github.com/s1dewalker/Portfolio_Analysis/blob/main/py_files/ETFs.ipynb)
